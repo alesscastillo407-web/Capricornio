@@ -1,4 +1,6 @@
-
+import os
+import json
+import subprocess
 
 # Creado autónomamente por Capri el 2026-10-31 23:04:26.215621
 def calcular_primos(limite):
